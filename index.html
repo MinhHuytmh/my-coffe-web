@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Milk Tea & Coffe</title>
+</head>
+<style>
+	<!-- header -->
+	* {
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box;
+	}
+	body{
+		background-color: #f8f4ff;
+		color: #333;
+		font-family: sans-serif,Geneva;
+	}
+	header{
+		background-color: #dcd0ff;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		padding: 15px 8%;
+
+	}
+	.Logo{
+		font-size: 26px;
+		font-weight: bold;
+		  color: #5e35b1;
+		  text-transform: uppercase;
+
+	}	
+	.Logo:hover{
+		 transform: scale(1.2);
+			cursor: pointer;
+	}
+	.navbar ul{
+		display: flex;
+		list-style-type: none;
+	}
+	.navbar ul li a{
+		text-decoration: none;
+		color: #5e35b1;
+		font-weight: 600;
+		padding: 10px 20px;
+		transition: 0.3s;
+	}
+	.navbar ul li a:hover{
+		color: orange;
+	}
+	.banner{
+		background: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80') center/cover;
+		height: 400px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		color: white;
+
+	}
+	.banner-text{
+		text-align: center;
+		font-style: italic;
+		 font-size: 3.5rem;
+		 text-shadow: 2px 2px rgba(0, 0, 0, 5.0);
+	}
+	main{
+		padding:60px 10%;
+		text-align: center;
+	}
+	.intro{
+		font-size: 1.5rem;
+		color: black;
+	}
+	/* Danh sach 3 mon nuoc*/
+	.card-container{
+		display: flex;
+		justify-content: center;
+		gap: 30px;
+		margin-bottom: 20px;
+	}
+	.card{
+		background: white;
+		flex: 1;
+		border-radius: 20px;
+		box-shadow: 2px 2px 0 0 rgba(0, 0, 0, 1.0);
+		padding: 20px;
+		max-width: 350px;
+		 transition: all 0.3s ease;
+
+	}
+	.card:hover{
+		  transform: translateY(-10px) scale(1.03);
+		 box-shadow: 0 15px 30px rgba(94, 53, 177, 0.2);
+	}
+	.card img{
+		width: 100%;
+        height: 200px;
+        object-fit: cover;
+		border-radius: 15px;
+		margin-bottom: 5px;
+
+
+	}
+	.card-h3{
+		color: #5e35b1;
+		margin-bottom: 10px;
+	}
+	.card-price{
+		 color: #ff4081;
+		 font-weight: bold;
+		 font-size: 1.2rem;
+		 margin-bottom: 10px;
+	}
+	footer{
+		background-color: #dcd0ff;
+		text-align: center;
+		padding: 40px;
+		color: #5e35b1;
+         margin-top: 50px;
+
+	}
+
+
+</style>
+<body>
+	<header>
+		 <div class="Logo">SH FlowX</div>
+		 <nav class="navbar">
+		 		<ul>
+		 		<li><a href="#">Trang chủ</a></li>
+		 		<li><a href="#">Menu</a></li>
+		 		<li><a href="#">Liên hệ</a></li>
+		 	</ul>
+		 </nav>
+	</header>
+			 <div class="banner">
+		 	<h1 class="banner-text">Không gian chill - Học là feel</h1>
+		 </div>
+	<main>
+		<div class="intro">
+			Tận hưởng những giây phút tĩnh lặng bên ly cà phê của. SH FlowX là nơi khơi nguồn cảm hứng cho những ý tưởng lớn lao của bạn.
+		</div>
+		<div class="card-container">
+			<div class="card">
+				 <img src="https://images.unsplash.com/photo-1541167760496-1628856ab752?auto=format&fit=crop&w=400&q=80" alt="Caffe">
+				 <h3>Caffe muoi</h3>
+				 <p class="card-price">35.000đ</p>
+				 <p>Huong vi beo doc dao, thuc uong ban chay tuan qua</p>
+			</div>
+			<div class="card">
+				<img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=400&q=80" alt="Tra">
+				<h3>Tra dao cam xa</h3>
+				<p class="card-price">45.000đ</p>
+				<p>Thanh mat, giai nhiet, bo sung nang luong cho ngay hoc tuoi moi</p>
+			</div>
+			<div class="card">
+				<img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=400&q=80" alt="Cacao">
+				<h3>Bac xiu da</h3>
+				<p class="card-price">30.000đ</p>
+				<p>Su ket hop hoan hao giua sua beo va chut nong nan cua caffe	</p>
+			</div>
+		</div>
+	</main>
+	<footer>
+		<p><strong>Dia chi: </strong> 470 Tran Dai Nghia, Ngu Hanh Son, Da Nang </p>
+		<p><strong>Hotline: </strong>+84 972 124 380 </p>
+	</footer>
+
+</body>
+</html>
